@@ -1,0 +1,11 @@
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\bin\Debug\net8.0\Market.DataAccessLayer.deps.json
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\bin\Debug\net8.0\Market.DataAccessLayer.dll
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\bin\Debug\net8.0\Market.DataAccessLayer.pdb
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\obj\Debug\net8.0\Market.DataAccessLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\obj\Debug\net8.0\Market.DataAccessLayer.AssemblyInfoInputs.cache
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\obj\Debug\net8.0\Market.DataAccessLayer.AssemblyInfo.cs
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\obj\Debug\net8.0\Market.DataAccessLayer.csproj.CoreCompileInputs.cache
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\obj\Debug\net8.0\Market.DataAccessLayer.dll
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\obj\Debug\net8.0\refint\Market.DataAccessLayer.dll
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\obj\Debug\net8.0\Market.DataAccessLayer.pdb
+C:\Users\nihat\source\repos\Ecommerce1\Market.DataAccessLayer\obj\Debug\net8.0\ref\Market.DataAccessLayer.dll

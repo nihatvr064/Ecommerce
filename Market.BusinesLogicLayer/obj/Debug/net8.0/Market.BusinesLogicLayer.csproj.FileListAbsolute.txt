@@ -1,0 +1,15 @@
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\bin\Debug\net8.0\Market.BusinesLogicLayer.deps.json
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\bin\Debug\net8.0\Market.BusinesLogicLayer.dll
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\bin\Debug\net8.0\Market.BusinesLogicLayer.pdb
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\bin\Debug\net8.0\Market.DataAccessLayer.dll
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\bin\Debug\net8.0\Market.DataAccessLayer.pdb
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\Market.BusinesLogicLayer.csproj.AssemblyReference.cache
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\Market.BusinesLogicLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\Market.BusinesLogicLayer.AssemblyInfoInputs.cache
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\Market.BusinesLogicLayer.AssemblyInfo.cs
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\Market.BusinesLogicLayer.csproj.CoreCompileInputs.cache
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\Market.B.ED909D32.Up2Date
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\Market.BusinesLogicLayer.dll
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\refint\Market.BusinesLogicLayer.dll
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\Market.BusinesLogicLayer.pdb
+C:\Users\nihat\source\repos\Ecommerce1\Market.BusinesLogicLayer\obj\Debug\net8.0\ref\Market.BusinesLogicLayer.dll

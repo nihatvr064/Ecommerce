@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Market.BusinesLogicLayer/1.0.0": {
+        "dependencies": {
+          "Market.DataAccessLayer": "1.0.0"
+        },
+        "runtime": {
+          "Market.BusinesLogicLayer.dll": {}
+        }
+      },
+      "Market.DataAccessLayer/1.0.0": {
+        "runtime": {
+          "Market.DataAccessLayer.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Market.BusinesLogicLayer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Market.DataAccessLayer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

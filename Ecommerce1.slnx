@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/ClassProject/" />
+  <Folder Name="/ClassProject/Market/">
+    <Project Path="Market.BusinesLogicLayer/Market.BusinesLogicLayer.csproj" Id="852508bf-f767-4121-8ede-1f48d91e7971" />
+    <Project Path="Market.DataAccessLayer/Market.DataAccessLayer.csproj" Id="67cc8896-06ca-4ad1-913c-8d0f3dd2f942" />
+    <Project Path="Market.UIConsole/Market.UIConsole.csproj" Id="e990f751-9850-46f9-8782-03979bc779bb" />
+  </Folder>
+</Solution>
